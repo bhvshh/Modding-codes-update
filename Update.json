@@ -1,9 +1,9 @@
 {
-  "showDialog": false,
+  "showDialog": true,
   "latestVersionCode": 2,
   "latestVersionName": "1.1",
-  "title": "App Is Under Maintenance Please Check Later",
-  "message": "Sorry forinconvenience",
+  "title": "UPDATE AVAILABLE V3.1.0",
+  "message": "New Patches, New Themes, New Tools and Many More On Modding Codes v3.1.0",
   "UpdateButtonText": "DOWNLOAD",
   "UpdateButtonUrl": "https://t.me/modsbybhvsh"
 }
